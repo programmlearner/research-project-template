@@ -1,0 +1,35 @@
+# 大数据文件
+data/raw/*.csv
+data/raw/*.mat
+data/raw/*.h5
+data/raw/*.npy
+results/checkpoints/*.pt
+results/checkpoints/*.pth
+results/checkpoints/*.onnx
+results/training/*.log
+
+# Simulink 生成文件
+experiments/simulation/slprj/
+experiments/simulation/*.slxc
+
+# LaTeX 编译产物
+paper/*.aux
+paper/*.log
+paper/*.synctex.gz
+paper/*.pdf
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out
+paper/sections/*.aux
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
